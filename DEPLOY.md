@@ -7,7 +7,7 @@ Static HTML site, no build step, no framework. Every page is self-contained and 
 | File | Purpose |
 |---|---|
 | `index.html` | Home: puzzle, hypotheses, measurements, approach, work packages, paper/team/news previews |
-| `papers.html` | Research: detailed entry per paper (P01–P06, P08) plus the monograph and the project AI policy (`#ai-policy`) |
+| `papers.html` | Research: detailed entry per paper (P01–P03, P08–P10, P12, plus unnumbered entries; updated 2026-12-09) plus the monograph and the project AI policy (`#ai-policy`) |
 | `publications.html` | Journal articles, working papers, expected outputs (empty states for now) |
 | `team.html` | Core team, co-authors and collaborators, open positions |
 | `news.html` | Timeline of milestones |
